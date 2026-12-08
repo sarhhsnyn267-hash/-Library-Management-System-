@@ -1,0 +1,1 @@
+</main><footer>Library Management System — Academic Project</footer></body></html>
